@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <style>
+
+    * {
+     padding:0;
+     margin:0; 
+      box-sizing: border-box;
+    }
+
+    .hero {
+      position:relative; 
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      background-size :cover;
+      inset: 0;
+      background: 
+      linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url( https://lh3.googleusercontent.com/KPaTgumITLPPn8tHduuGjWFweSK0w66vwDWJmT7sizYiynAoGYx4iBy9Iqrf-UUpEhGHlwCRzRx1subRAYnEVglf=s1600-w1600-h1000)    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      color: rgb(179, 128, 128);
+    }
+
+    .hero-content p {
+      font-size: 1rem;
+            color: rgb(245, 209, 209);
+
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 900;
+      color: #862626;
+      letter-spacing: 4px;
+      margin-bottom: 0.8rem;                                                                                                                                                                       
+    }
+
+    .hero-content h3 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: rgb(226, 200, 200);
+    }
+    .navbar {
+    background-color:rgba(0, 0, 0, 0.65);
+    overflow: hidden; 
+    padding: 10px;
+}
+
+.logo {
+    float: right;
+    color: rgb(230, 156, 156);
+    font-size: 20px;
+}
+
+.nav-links {
+    float: left; 
+    list-style: none;
+}
+
+.nav-links li {
+    float: left; 
+}
+
+.nav-links li a {
+    display: block;
+    color: rgb(234, 167, 167);
+    padding: 10px 20px;
+    text-decoration: none;
+}
+    .nav-links a:hover{
+    background-color: rgb(252, 241, 241);
+    }
+  </style>
+</head>
+<body>
+   <nav class="navbar">
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p>Hello I'm</p>
+      <h1>Soha Mohamed</h1>
+      <strong><h3>Professional Graphic Designer</h3></strong>
+    </div>
+  </section>
+
+</body>
+</html>
